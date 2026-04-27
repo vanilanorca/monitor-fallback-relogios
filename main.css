@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+    padding: 20px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+#logo{
+    width: 160px;
+}
+
+.status {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+#destaque {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #1e1e1e;
+    border-left: 5px solid #ff6b6b;
+    font-size: 18px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1a1a1a;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+    text-align: left;
+}
+
+th {
+    background: #222;
+}
+
+tr:hover {
+    background: #2a2a2a;
+}
+
+.api {
+    color: #ff6b6b;
+    font-weight: bold;
+}
